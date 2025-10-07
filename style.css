@@ -1,0 +1,611 @@
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+
+body {
+    background-color: black;
+    color: hsl(0, 0%, 100%);
+
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    /* justify-content: center; */
+    text-align: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.nav:hover {
+    cursor: pointer;
+
+}
+
+.first_logo {
+    margin-left: 15px;
+}
+
+.home_logo {
+    width: 35px;
+    height: 34px;
+    padding: 2px;
+    /* justify-content: center;
+    align-items: center; */
+    background-color: #121212;
+    border-radius: 50%;
+    margin-left: 20px;
+}
+
+.home_logo img {
+    padding: 6px;
+}
+
+.search_engine {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #121212;
+    margin-left: 5px;
+    padding: 6px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.seacrh_logo {
+    display: flex;
+    border-color: white;
+    margin-left: 5px;
+}
+
+.search_engine input {
+    padding: 5px 140px 5px 3px;
+    font-size: 12px;
+    background-color: #121212;
+    border-style: none;
+    color: white;
+    border-color: #121212;
+    margin-left: 5px;
+
+}
+
+.browse_logo {
+    margin-left: 5px;
+    display: flex;
+    margin-right: 8px;
+}
+
+.psd {
+    gap: 8px;
+    font-family: sans-serif;
+    display: flex;
+    color: #b3b3b3;
+    margin-left: 21vw;
+    font-size: 14px;
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+.slash {
+    font-size: 25px;
+}
+
+.psd a {
+    text-decoration: none;
+    color: #b3b3b3;
+}
+
+.isl a {
+    text-decoration: none;
+    color: #b3b3b3;
+}
+
+.isl {
+    gap: 12px;
+    display: flex;
+    color: #b3b3b3;
+    margin-left: 20px;
+    font-size: 13px;
+    justify-content: center;
+    align-items: center;
+    /* margin-right: 10px; */
+    font-weight: 600;
+}
+
+.login {
+    padding: 12px 25px 12px 25px;
+    border-radius: 20px;
+    border-style: none;
+    font-weight: 700;
+    background-color: white;
+    color: black;
+    font-weight: 800;
+}
+
+
+.install_btn {
+    margin-top: 6px;
+}
+
+a:hover {
+    transform: translateY(1px) scale(1.07);
+    transform: translatex(1px) scale(1.07);
+    color: white;
+    /* box-shadow: 0 6px 18px rgba(189, 86, 13, 0.18); */
+    /* box-shadow: 0 6px 18px rgba(200, 170, 2, 0.549); */
+    /* background: #f4f8fb; */
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    column-gap: 5px;
+    flex-direction: row;
+}
+
+.left {
+    width: 30vw;
+    height: 70vw;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: #121212;
+    margin-left: 5px;
+    margin-top: -6px;
+}
+
+.your_library {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px;
+    margin-bottom: 34px;
+    padding: 3px;
+    font-size: 13px;
+    /* position: fixed; */
+}
+
+.your_library svg {
+    padding: 6px;
+}
+
+.your_library svg:hover {
+    cursor: pointer;
+    background-color: #1f1f1f;
+    border-radius: 50%;
+    /* padding: 6px; */
+
+}
+
+.left_box1 {
+    background-color: #1f1f1f;
+    margin-top: 10vw;
+    margin: 12px;
+    padding: 12px 13.5vw 12px 16px;
+    display: flex;
+    flex-direction: column;
+    place-self: flex-start;
+    gap: 12px;
+    border-radius: 10px;
+}
+
+.left_box1 span {
+    font-size: 10.5px;
+    margin-left: -31.5px;
+}
+
+.create_playlist {
+    padding: 8px 15px 8px 15px;
+    border-radius: 20px;
+    border-style: none;
+    font-weight: 700;
+    font-size: 11px;
+    margin-left: -22px;
+    background-color: white;
+    color: black;
+    font-weight:700;
+
+}
+
+.create_playlist:hover {
+    transform: translateY(0.5px) scale(1.07);
+    transform: translatex(0.5px) scale(1.07);
+}
+
+.left_box2 {
+    background-color: #1f1f1f;
+    margin-top: 10vw;
+    margin: 12px;
+    padding: 12px 8vw 12px 16px;
+    display: flex;
+    flex-direction: column;
+    place-self: flex-start;
+    gap: 12px;
+    border-radius: 10px;
+
+}
+
+.left_box2 .EPISODES {
+    font-size: 12PX;
+}
+
+.left_box2 .btn_playlist {
+    margin-left: -90px;
+}
+
+.left_box2 .btn_playlist:hover {
+    cursor: pointer;
+    /* padding: 10px;
+     */
+    transform: translateY(0.5px) scale(1.07);
+    transform: translatex(0.5px) scale(1.07);
+}
+
+.left_footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 10px;
+    margin-left: 25px;
+    font-size: 9px;
+    margin-top: 30px;
+}
+
+.left_footer a {
+    text-decoration: none;
+    color: rgb(162, 161, 161);
+}
+
+.first_footer {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+
+}
+
+.second_footer {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+
+}
+
+.third_footer {
+    font-size: 10px;
+    color: white;
+}
+
+.third_footer a {
+    color: white;
+}
+
+.openlang {
+    border-radius: 10px;
+}
+
+.lang {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-radius: 18px;
+    border: 1px solid white;
+    background-color: #1f1f1f;
+    color: white;
+    font-weight: 500;
+    padding: 5px 15px;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+.lang:hover {
+    transform: translateY(0.5px) scale(1.07);
+    transform: translatex(0.5px) scale(1.07);
+}
+
+.right {
+    width: 70vw;
+    height: 70vw;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: #121212;
+    margin-right: 5px;
+    margin-top: -6px;
+
+
+}
+
+.right_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px;
+    background-color: #202020;
+    padding: 14px;
+    padding-bottom: 14px;
+    padding-left: 30px;
+    padding-right: 30px;
+
+}
+
+.right_header p {
+    font-size: 12px;
+}
+
+.right_header h4 {
+    font-size: 22px;
+
+}
+
+.right_box {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 10px;
+    margin-left: -8px;
+    flex-wrap: wrap;
+    max-height: 30vw;
+    overflow-y: scroll;
+    position: relative;
+
+}
+
+.song:hover {
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; */
+    background-color: #1f1f1f;
+    /* padding: 10px; */
+    border-radius: 10px;
+    /* width: 140px; */
+}
+
+.song {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* background-color: #1f1f1f; */
+    padding: 10px;
+    border-radius: 10px;
+    width: 125px;
+}
+
+.song img {
+    width: 120px;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.song p {
+    font-size: 12px;
+    font-weight: 600;
+    text-align: start;
+    color: white;
+    margin-left: 10px;
+}
+
+.play_btn {
+    position: absolute;
+    margin-top: 40px;
+    margin-left: 79px;
+    padding: 4px;
+    border-radius: 50px;
+    border-style: none;
+    background-color: #58e489;
+    display: flex;
+    justify-content: center;
+    opacity: 0;
+}
+
+.play_btn:hover {
+    cursor: pointer;
+    transform: translateY(0.5px) scale(1.07);
+    transform: translatex(0.5px) scale(1.07);
+    opacity: 1;
+}
+
+.right_artists {
+
+    /* display: flex; */
+    margin-top: 20px;
+    /* width: 62vw; */
+    /* justify-content: space-between;
+     */
+    row-gap: 50vw;
+    display: flex;
+    width: 65vw;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 25px;
+}
+
+.right_artists h4 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.right_artists p {
+    font-size: 13px;
+    color: #b3b3b3;
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+/* -------------------------
+   Global dark scrollbar for the whole page
+   (use .dark-scrollbar on specific containers if you prefer)
+   ------------------------- */
+
+/* Tell Chromium-based browsers to treat this area as dark (helps overlay scrollbars) */
+:root {
+    color-scheme: dark;
+    /* Hint for browsers to use dark UI where available */
+}
+
+/* Optional: apply only when you want a dark scrollbar class on a container:
+   .dark-scrollbar { overflow: auto; } */
+
+/* ---------- Firefox ----------
+   Use standardized properties for Firefox */
+:root,
+.dark-scrollbar {
+    /* thumb color, track color */
+    scrollbar-color: #4b5563 #0b0f13;
+    /* thumb, track */
+    scrollbar-width: thin;
+    /* auto | thin | none */
+}
+
+/* ---------- WebKit (Chrome, Edge, Safari) ----------
+   Full control via pseudo-elements */
+.dark-scrollbar::-webkit-scrollbar,
+::-webkit-scrollbar {
+    width: 12px;
+    /* vertical scrollbar width */
+    height: 12px;
+    /* horizontal scrollbar height */
+}
+
+.dark-scrollbar::-webkit-scrollbar-track,
+::-webkit-scrollbar-track {
+    background: #0b0f13;
+    /* track (page behind the thumb) */
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.dark-scrollbar::-webkit-scrollbar-thumb,
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #3b4250, #2b3037);
+    /* subtle gradient */
+    border-radius: 8px;
+    border: 2px solid rgba(11, 15, 19, 0.9);
+    /* give a small gap feel */
+    min-height: 28px;
+    /* ensures thumb is usable on large documents */
+}
+
+/* Thumb hover & active states for affordance */
+.dark-scrollbar::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #505662, #3b4148);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.02);
+}
+
+.dark-scrollbar::-webkit-scrollbar-thumb:active,
+::-webkit-scrollbar-thumb:active {
+    background: linear-gradient(180deg, #2f353c, #23272b);
+}
+
+/* Corner (where horizontal + vertical meet) */
+.dark-scrollbar::-webkit-scrollbar-corner {
+    background: #0b0f13;
+}
+
+/* Accessibility tip (high contrast): if you have a site preference toggle,
+   ensure the thumb has enough contrast against the track (WCAG guidance). */
+
+.playbar {
+    background-color: rgba(205, 74, 74, 0.937);
+    padding: 10px;
+    margin-left: 10px;
+    width: 64vw;
+    /* display: flex; */
+    height: 35px;
+    /* gap: 50px; */
+    /* justify-content: center; */
+    position: absolute;
+    bottom: 20px;
+    border-radius: 20px;
+    position: fixed;
+
+}
+.songbtn svg{
+    cursor: pointer;
+;
+}
+.songbtn img{
+    cursor: pointer;
+}
+
+.songbtn {
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    margin-top: 12px;
+
+}
+
+.songlist {
+    display: flex;
+    flex-direction: column;
+    /* align-items: flex-start; */
+    margin-left: 18vw;
+    font-size: 12px;
+    
+    width: 20vw;
+    margin-bottom: 40px;
+}
+.songlist ul {
+    /* list-style: none; */
+    text-align: start; 
+    margin-left: -200px; 
+    padding: 0px; 
+     /* border: 1px solid white; */
+     width: 25vw;
+    height: 100px;
+    overflow-y: scroll;
+    height: 35vh;
+    /* background-color: white; */
+    color: white;
+     border-radius: 10px; 
+}
+.songlist ul li {
+    padding: 4px 0px 4px 10px;
+    border-bottom: 1px solid gray;
+    width: 20vw;
+    list-style-type: decimal;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.songinfo{
+    width: 344px;
+}
+.seekbar{
+    background-color: rgb(231, 228, 228);
+    height: 0.2px;
+    width: 96%;
+    border: 2px solid rgb(237, 231, 231);
+    border-radius: 10px;
+    position: absolute;
+    margin-left: 6px;
+    /* background: black; */
+}
+.circle{
+    background-color: white;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+        position: absolute;
+    bottom: -6px;
+    margin-left: -2px;
+    transition: left 0.5s;
+    ;
+}

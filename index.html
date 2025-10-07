@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="nav">
+        <div class="first_logo">
+            <img src="logo.svg" alt="spotify">
+        </div>
+        <div class="second_logo">
+            <div class="home_logo">
+                <img src="home.svg" alt="home">
+
+            </div>
+        </div>
+        <span class="search_engine">
+            <span class="seacrh_logo"><img src="search.svg" alt="search">
+            </span>
+            <input type="text" placeholder="What do You Want to play??">
+            <p>| </p>
+            <span class="browse_logo">
+                <img src="browse.svg" alt="browse">
+            </span>
+        </span>
+        <div class="psd">
+            <a href="https://www.spotify.com/in-en/premium/">
+                <span class="Premium">Premium</span></a>
+            <a href="https://support.spotify.com/in-en/">
+                <span class="Support">Support</span>
+            </a>
+            <a href="https://www.spotify.com/in-en/download/windows/">
+                <span class="Download">Download</span>
+            </a>
+        </div>
+        <p class="slash">|</p>
+
+        <div class="isl">
+            <a href="https://open.spotify.com/download">
+                <img class="install_btn" src="install.svg" alt="Install App"></a>
+            <a href="https://open.spotify.com/download"><span class="Install">Install App
+
+                </span></a>
+            <a href="https://www.spotify.com/in-en/signup?forward_url=https%3A%2F%2Fopen.spotify.com%2Fdownload">
+                <span class="signup">Sign up</span></a>
+            <a href="https://accounts.spotify.com/en/v2/login?continue=https%3A%2F%2Fopen.spotify.com%2F">
+                <button class="login">Log in</button></a>
+        </div>
+
+    </div>
+    <div class="flex">
+        <div class="left">
+            <div class="your_library">Your Library <svg xmlns="http://www.w3.org/2000/svg" height="14" fill="white"
+                    data-encore-id="icon" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline"
+                    viewBox="0 0 16 16"
+                    style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                    <path
+                        d="M15.25 8a.75.75 0 0 1-.75.75H8.75v5.75a.75.75 0 0 1-1.5 0V8.75H1.5a.75.75 0 0 1 0-1.5h5.75V1.5a.75.75 0 0 1 1.5 0v5.75h5.75a.75.75 0 0 1 .75.75">
+                    </path>
+                </svg> </div>
+            <div class="songlist">
+                <ul>
+                    <!-- <li><img src="music1.svg" alt="">
+                        <div class="songinfo">
+                            <div>Song Name</div>
+                            <div>Artist Name</div>
+                        </div>
+                           <img src="play_btn.svg" alt="">
+                       </li> -->
+
+                </ul>
+            </div>
+            <div class="left_box1">
+                <h5>Create your first playlist</h5>
+                <span>It's easy,we we'll help you</span>
+                <span><button class="create_playlist">Create Playlist</button>
+                </span>
+            </div>
+            <div class="left_box2">
+                <h5 class="follow">Let's find some podcaste to follow</h5>
+                <span class="EPISODES">We'll keep you updated on new episodes</span>
+                <span class="btn_playlist"><button class="create_playlist">Browse podcasts</button>
+                </span>
+            </div>
+            <div class="left_footer">
+
+
+
+                <div class="first_footer"> <a href="https://www.spotify.com/in-en/legal/"><span>Legal</span></a>
+                    <a href="https://www.spotify.com/in-en/safetyandprivacy/"><span>Safety &amp; Privacy
+                            Center</span></a>
+                    <a href="https://www.spotify.com/in-en/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    <a href="https://www.spotify.com/in-en/legal/cookies-policy/"><span>Cookies</span></a>
+                </div>
+                <div class="second_footer"><a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3"><span>About
+                            Ads</span></a>
+                    <a href="https://www.spotify.com/in-en/accessibility/"><span>Accessibility</span></a>
+                </div>
+                <div class="third_footer"><a draggable="false" href="https://www.spotify.com/legal/cookies-policy/"
+                        target="_blank" rel="noopener"><span>Cookies</span></a> </div>
+
+                <div class="openlang"><button class="lang" data-testid="language-selection-button"
+                        data-encore-id="buttonSecondary"><span aria-hidden="true"><svg data-encore-id="icon"
+                                fill="white" height="13" role="img" aria-hidden="true" viewBox="0 0 16 16"
+                                style="--encore-icon-height: var(--encore-graphic-size-decorative-smaller); --encore-icon-width: var(--encore-graphic-size-decorative-smaller);">
+                                <path
+                                    d="M8.152 16H8a8 8 0 1 1 .152 0m-.41-14.202c-.226.273-.463.713-.677 1.323-.369 1.055-.626 2.496-.687 4.129h3.547c-.06-1.633-.318-3.074-.687-4.129-.213-.61-.45-1.05-.676-1.323-.194-.235-.326-.285-.385-.296h-.044c-.055.007-.190.052-.391.296M4.877 7.25c.062-1.771.34-3.386.773-4.624q.148-.427.329-.806a6.51 6.51 0 0 0-4.436 5.43zm-3.334 1.5a6.51 6.51 0 0 0 4.436 5.43 8 8 0 0 1-.33-.806c-.433-1.238-.710-2.853-.772-4.624zm4.835 0c.061 1.633.318 3.074.687 4.129.214.61.451 1.05.677 1.323.202.244.336.29.391.297l.044-.001c.06-.01.190-.061.385-.296.226-.273.463-.713.676-1.323.37-1.055.626-2.496.687-4.129zm5.048 0c-.061 1.771-.339 3.386-.772 4.624q-.123.353-.268.674a6.5 6.5 0 0 0 4.071-5.298zm3.031-1.5a6.51 6.51 0 0 0-4.071-5.298q.145.322.268.674c.433 1.238.711 2.853.772 4.624z">
+                                </path>
+                            </svg></span>English</button></div>
+
+            </div>
+
+        </div>
+        <div class="right">
+
+
+            <div class="right_header">
+                <h4>Trending songs</h4>
+                <p>Show all</p>
+            </div>
+
+            <div class="right_box">
+                <div class="song">
+
+                    <!-- <div class="card1">
+                        <img src="https://i.scdn.co/image/ab67616d00001e02fb17ca2db5032550091a6f9a" alt=""
+                            height="200px">
+                        <h3>PERFECT (From "Sunny Sanskari Ki Tulsi Kumari")</h3>
+                        <pre> Guru Randhawa Gill 
+                                    Machhrai Rony Ajnali </pre>
+
+                    </div>
+                    <div class="card2">
+                        <img src="https://i.scdn.co/image/ab67616d00001e0282b8f6c6885d71292d59ec5c" alt=""
+                            height="200px">
+                        <h3>Guns and Roses (From "They Call Him OG")</h3>
+                        <pre> Thaman S 
+                                 Harsha Darivemula </pre>
+
+                    </div>
+                    <div class="card2">
+                        <img src="https://i.scdn.co/image/ab67616d00001e02fc0bd4908285d51631e00445" alt=""
+                            height="200px">
+                        <h3>Kokaina</h3> -->
+                        <!-- <pre>Badshah Simiran Kaur 
+                                 Dhadli Hiten </pre>
+
+                    </div>
+                    <div class="card2">
+                        <img src="https://i.scdn.co/image/ab67616d00001e02fae67092d3fac52c3348e62f" alt=""
+                            height="200px">
+                        <h3>3am In Gillco</h3>
+                        <pre>Prem Dhillon, The Kidd </pre>
+ -->
+
+                                  
+                    <!-- </div> -->
+                    <!-- <!-- <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div>
+                <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e0283141000ee8ce3b893a0b425" alt="song1">
+                    <p class="title">Finding Her</p>
+                    <p class="title_font">Kushagra,Bharath</p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div> -->
+                <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e022e15fbd6a10bc9d5994e3abf" alt="song1">
+                    <p class="title">Chogada</p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div>
+                <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e026e0d117bd7272ed3c787851b" alt="song1">
+                    <p class="title">Ghafoor</p>
+                    <p></p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div>
+                <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e0203b41d32b65a4d6bca8ec665" alt="song1">
+                    <p class="title">Sundari</p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div> -->
+
+                    <!-- <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song6">
+                    <p class="title"></p>  -->
+
+
+                    <!-- <div class="right_artists">
+                    <h4>Popular artists</h4>
+                    <p>Show all</p>
+                </div>
+                 <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div> 
+                <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div>
+                <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div>
+                <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div>
+                <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18"
+                            border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true"
+                            class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24">
+                            <path
+                                d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606">
+                            </path>
+                        </svg></button>
+                </div> 
+                 <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18" border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24"><path d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606"></path></svg></button>
+                </div>
+                 <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18" border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24"><path d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606"></path></svg></button>
+                </div> 
+                 <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18" border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24"><path d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606"></path></svg></button>
+                </div>
+                 <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18" border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24"><path d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606"></path></svg></button>
+                </div>
+                 <div class="song">
+                    <img src="https://i.scdn.co/image/ab67616d00001e02e8a1e2e0921890c8f3e0a001" alt="song1">
+                    <p class="title">Meri maa ke baraber koi nahi</p>
+                    <button class="play_btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" data-encore-id="icon" height="18" width="18" border-radius="50" fill="black" background-color="green" role="img" aria-hidden="true" class="e-91000-icon e-91000-baseline" viewBox="0 0 24 24"><path d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606"></path></svg></button>
+                </div>
+                  -->
+
+
+
+
+                </div>
+                <div class="playbar">
+                    <div class="seekbar">
+                        <div class="circle"></div>
+                    </div>
+                    <div class="songinfo">
+
+
+
+                    </div>
+                    <div class="songbtn">
+                        <svg id="previous_button" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                            height="24" color="#000000" fill="none">
+                            <path
+                                d="M8.06492 12.6258C8.31931 13.8374 9.67295 14.7077 12.3802 16.4481C15.3247 18.3411 16.797 19.2876 17.9895 18.9229C18.3934 18.7994 18.7654 18.5823 19.0777 18.2876C20 17.4178 20 15.6118 20 12C20 8.38816 20 6.58224 19.0777 5.71235C18.7654 5.41773 18.3934 5.20057 17.9895 5.07707C16.797 4.71243 15.3247 5.6589 12.3802 7.55186C9.67295 9.29233 8.31931 10.1626 8.06492 11.3742C7.97836 11.7865 7.97836 12.2135 8.06492 12.6258Z"
+                                stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+                            <path d="M4 4L4 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                        </svg>
+                        <img id="play" src="play_btn.svg" alt="">
+                        <svg id="next_button" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                            height="24" color="#000000" fill="none">
+                            <path
+                                d="M15.9351 12.6258C15.6807 13.8374 14.327 14.7077 11.6198 16.4481C8.67528 18.3411 7.20303 19.2876 6.01052 18.9229C5.60662 18.7994 5.23463 18.5823 4.92227 18.2876C4 17.4178 4 15.6118 4 12C4 8.38816 4 6.58224 4.92227 5.71235C5.23463 5.41773 5.60662 5.20057 6.01052 5.07707C7.20304 4.71243 8.67528 5.6589 11.6198 7.55186C14.327 9.29233 15.6807 10.1626 15.9351 11.3742C16.0216 11.7865 16.0216 12.2135 15.9351 12.6258Z"
+                                stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path>
+                            <path d="M20 5V19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+                        </svg>
+                    </div>
+                    <div class="songtime">
+
+
+                    </div>
+                </div>
+
+            </div>
+            <script src="script.js"></script>
+</body>
+
+</html>
