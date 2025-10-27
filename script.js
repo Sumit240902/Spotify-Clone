@@ -1,69 +1,4 @@
-// console.log("Let's start writing JavaScript");
 
-// async function getsongs() {
-//     let songs = [];
-//     try {
-//         let response = await fetch("http://127.0.0.1:5500/songs/");
-//         let htmlText = await response.text();
-//         console.log(htmlText);
-
-//         let div = document.createElement("div");
-//         div.innerHTML = htmlText;
-
-//         let links = div.getElementsByTagName("a");
-
-//         for (let i = 0; i < links.length; i++) {
-//             const element = links[i];
-//             if (element.href.endsWith(".mp3")) {
-//                 songs.push(element.href.split("/songs/")[1]);
-//                 sessionStorage.setItem(`song${i}`, element.href);
-//             }
-//         }
-
-//         console.log("Songs found:", songs);
-//     } catch (error) {
-//         console.error("Error fetching songs:", error);
-//     }
-//     return songs;
-// }
-// const playmusic = (track) => {
-//     let audio = new Audio(track)
-//     audio.play();
-// }
-
-
-// async function main() {
-//     let currentSong;
-//     // get the list of all songs from the server
-//     let songs = await getsongs();
-//     console.log(songs);
-//     // show all the song in the playlist
-//     let songUL = document.querySelector(".songlist").getElementsByTagName("ul")[0]
-//     for (const song of songs) {
-//         songUL.innerHTML = songUL.innerHTML + `<li><img src="music1.svg" alt="">
-//                         <div class="songinfo">
-//                             <div> ${song.replaceAll("%20"," ")}</div>
-//                             <div>Sumit </div>
-//                         </div>
-//                            <img src="play_btn.svg" alt="">  
-
-
-//        </li>`;
-
-//     }
-// // play the first song
-//     // var audio = new Audio(songs[0]);
-//     // audio.play();
-//     // attach an event listener to each songs 
-//     Array.from(document.querySelector(".songlist").getElementsByTagName("li")).forEach( e => {
-//         e.addEventListener("click", element => {
-//         console.log(e.querySelector(".songinfo").firstElementChild.innerText);
-//         playmusic(e.querySelector(".songinfo").firstElementChild.innerText.trim());
-//         })
-
-// })
-// }
-// main();
 console.log("Let's start writing JavaScript");
 
 let currentAudio = null; // Global variable to track currently playing audio
@@ -153,5 +88,6 @@ async function main() {
         })
     }
 }
+
 
 main();
